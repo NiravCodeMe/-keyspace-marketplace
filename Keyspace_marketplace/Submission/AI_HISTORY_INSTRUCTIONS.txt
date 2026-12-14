@@ -1,0 +1,12 @@
+Eneba requires the full AI conversation history, including prompts and responses.
+This package contains a decision summary (docs/AI_USAGE.md), NOT the required full transcript.
+
+1. Open the assignment conversation in ChatGPT and use Share in the conversation menu.
+2. Review the share preview to ensure it includes the initial assignment screenshots, all relevant prompts and responses and this follow-up. Copy the actual share link, or export the full conversation as Markdown using an available export method.
+3. If the share preview excludes any relevant messages, provide the complete history in a Markdown attachment. Do not submit a reconstructed transcript or an AI summary instead.
+4. Review the shared information before sending. If sensitive details appear, use an appropriate safe export method and explain any necessary redactions.
+5. Insert the verified link into Submission_Email.txt, or attach the full Markdown transcript.
+
+No chat share link has been created here; only you can verify the actual shared history.
+
+IMPORTANT: Include the VS Code agent that produced the uploaded Windows build and any agent used to finalize the project. Include the current ChatGPT revision. The summary in the repository is not a substitute for the original complete history. Do not share secrets or account tokens; review any necessary redactions with the recipient.

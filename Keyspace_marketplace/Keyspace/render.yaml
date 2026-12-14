@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: keyspace-marketplace
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECURE_COOKIE
+        value: "true"
+      - key: DB_PATH
+        value: /tmp/keyspace.db

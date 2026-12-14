@@ -1,0 +1,61 @@
+Keyspace release candidate — 14 December 2026
+Executed in Linux sandbox with Windows-origin uploaded npm tree.
+
+go version go1.23.2 linux/amd64
+v22.16.0
+
+== Go race tests, vet and compilation ==
+=== RUN   TestSearch
+--- PASS: TestSearch (0.00s)
+=== RUN   TestPBKDF2
+--- PASS: TestPBKDF2 (0.00s)
+=== RUN   TestMarketplace
+--- PASS: TestMarketplace (4.02s)
+=== RUN   TestQuoteAndAvailability
+--- PASS: TestQuoteAndAvailability (0.02s)
+=== RUN   TestConcurrentCheckout
+--- PASS: TestConcurrentCheckout (1.06s)
+=== RUN   TestAuthThrottleAndHeaders
+--- PASS: TestAuthThrottleAndHeaders (0.01s)
+PASS
+ok  	marketplace	6.134s
+
+== Full TypeScript strict typecheck ==
+PASS: tsc --noEmit
+
+== Frontend controller/live HTTP API ==
+{"status":"ok"}
+
+> eneba-intern-marketplace@1.0.0 test:integration
+> node ../tests/frontend_integration.cjs
+
+PASS database-driven homepage renders
+PASS transposed typo plus platform and stock filter
+PASS empty search result renders
+PASS product detail and seller list render
+PASS cart accepts distinct sellers
+PASS cart and request ID persist together
+PASS unchanged quote preserves idempotency key
+PASS cart mutation rotates idempotency key
+PASS login route retains return path
+PASS registration restores checkout
+PASS lost payment response preserves cart and request ID
+PASS safe retry returns order and demo key
+PASS only one order after retry
+PASS logout hides order history
+PASS server also rejects unauthenticated order requests
+Frontend controller/live API integration: 15 checks passed.
+
+== Revised standard Vite build ==
+/mnt/data/keyspace_review/Keyspace_Eneba_Complete_Package/Keyspace/frontend/node_modules/rollup/dist/native.js:124
+		throw new Error(
+		      ^
+
+Error: Cannot find module @rollup/rollup-linux-x64-gnu. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at requireWithFriendlyError (/mnt/data/keyspace_review/Keyspace_Eneba_Complete_Package/Keyspace/frontend/node_modules/rollup/dist/native.js:124:9)
+    at Object.<anonymous> (/mnt/data/keyspace_review/Keyspace_Eneba_Complete_Package/Keyspace/frontend/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+BLOCKED: uploaded node_modules contains Windows native binaries only; registry DNS unavailable. Vite build not verified.
+
+Real browser test: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR on local URL).
+Docker build: not run, Docker is unavailable. GitHub CI/deployment: not run; accounts not connected.

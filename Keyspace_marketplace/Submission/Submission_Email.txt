@@ -1,0 +1,22 @@
+TO: internship@eneba.com
+SUBJECT: Software Engineer Intern Assignment 2027 — Andrius Žiulys
+
+Hi Ieva and the Eneba Talent Team,
+
+Thank you for the opportunity to complete the Software Engineer Intern assignment.
+
+I am submitting Keyspace, an independent Eneba-inspired digital game marketplace developed with AI assistance using React, TypeScript, Go and SQLite. It includes a database-driven homepage, typo-tolerant search, product filters, seller comparison, authentication, transactional simulated checkout, and digital key delivery.
+
+GitHub repository: [ACTUAL VERIFIED REPOSITORY URL]
+Live application: [ACTUAL VERIFIED PUBLIC HTTPS URL]
+Full AI conversation histories: [ACTUAL CHATGPT LINK AND VS CODE AGENT HISTORY LINK OR ATTACHMENTS]
+
+My English CV is attached. The repository documentation explains the architecture, implementation decisions, tests and limitations, including simulated payments and ephemeral free-tier database storage.
+
+I look forward to discussing the project and my development approach with your team.
+
+Best regards,
+Andrius Žiulys
+
+---
+DO NOT SEND THIS TEMPLATE AS-IS: replace all bracketed fields with actual links or attachments; confirm your CV and complete AI histories. Remove this note. Review all links in a logged-out browser.

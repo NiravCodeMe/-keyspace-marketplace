@@ -1,0 +1,18 @@
+KEYSPACE — GALUTINIO KANDIDATO PAKETAS
+14 gruodžio 2026
+
+1. Išarchyvuok paketą. VS Code atidaryk tik aplanką Keyspace — tai projekto šaltinis. Submission aplanke yra privatūs dokumentai. Jų į viešą GitHub nekelk.
+2. Greitas kelias: atidaryk FINALIZE_WITH_VSCODE.md, nukopijuok ten esantį promptą į VS Code agentą. Agentas turi paleisti build, testus ir, jei tavo paskyros prijungtos, sukurti repo bei Render aplikaciją. Išsaugok visą jo pokalbį.
+3. Rankinis Windows paleidimas (Docker Desktop turi veikti):
+   powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
+   Atidaryk http://localhost:8080
+   Patikra: powershell -ExecutionPolicy Bypass -File .\scripts\verify.ps1
+   Naršyklės testas: įdiek Playwright ir Chromium, pridėk -Browser.
+4. GitHub: publikuok tik Keyspace turinį (įskaitant .github ir .gitignore). Render: Free Docker Web Service arba Blueprint iš render.yaml, health /api/health. Patikrink veikiančią HTTPS nuorodą ir testus.
+5. Išsaugok pilną ChatGPT istoriją per Share arba eksportą ir visas VS Code agentų istorijas. Vien summary nepakanka. Įkelk tik saugiai peržiūrėtus pokalbius / pateik nuorodas laiške.
+6. Peržiūrėk CV (jei nori, pridėk aktualų telefono numerį ir el. paštą). Užpildyk Submission_Email.txt tikromis nuorodomis ir pridėk anglišką CV. Siųsk internship@eneba.com.
+
+PATVIRTINTA: 6 Go testai su race detector, go vet, Go build, pilnas TypeScript typecheck, 15 frontend valdiklio / realaus HTTP API patikrinimų.
+NEPATVIRTINTA: atnaujinto Vite production build, tikro naršyklės E2E, Docker ir viešas deployment. Linux aplinkoje trūko vietinių npm modulių, naršyklės navigaciją blokavo politika, paskyros neprijungtos. GitHub ir Render adresų nėra. Tai galutiniam publikavimui paruoštas šaltinis, o ne jau pateikta užduotis.
+
+Terminas: 7 dienos nuo gauto laiško. Jeigu laiškas gautas gruodžio 7 d., gruodžio 14 d. yra termino diena. Patikrink tikrą gavimo datą ir laiką.
